@@ -37,7 +37,7 @@
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="assets/sophia_bust.jpg" alt="Sophia - Cognitive Intent Hemisphere" width="124" />
+        <img src="assets/sophia_bust.jpg" alt="Sophia - Seven-Strata Obsidian Totem and Constellation Core" width="124" />
       </div>
       <h4 align="center">Sophia (Intent Core)</h4>
       <p>Architectural synthesis, specification authoring, institutional memory continuity (<code>mneme.db</code>), and orthogonal conformance review across cloud frontier models or dedicated air-gapped GPU silicon.</p>
