@@ -37,14 +37,14 @@
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="assets/sophia_bust.jpg" alt="Sophia - Seven-Strata Obsidian Totem and Constellation Core" width="124" />
+        <img src="assets/sophia_bust.webp" alt="Sophia - Seven-Strata Obsidian Totem and Constellation Core" width="124" />
       </div>
       <h4 align="center">Sophia (Intent Core)</h4>
       <p>Architectural synthesis, specification authoring, institutional memory continuity (<code>mneme.db</code>), and orthogonal conformance review across cloud frontier models or dedicated air-gapped GPU silicon.</p>
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <img src="assets/nomos_bust.jpg" alt="Nomos - Deterministic Substrate Core" width="124" />
+        <img src="assets/nomos_bust.webp" alt="Nomos - Deterministic Substrate Core" width="124" />
       </div>
       <h4 align="center">Nomos (Substrate Core)</h4>
       <p>Compiled Go execution physics: read-only <code>main</code> Branch Guard, <code>58</code> polyglot AST &amp; Software Physics gates, <code>~4ms</code> pre-tool security airlock (<code>nomos hook</code>), CI diff-mutation proofs, and optional parallel Git worktrees.</p>
