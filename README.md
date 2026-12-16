@@ -28,7 +28,7 @@
   ```
 
 <div align="center">
-  <img src="assets/nomos_hero_blueprint_v1_5.jpg" alt="Nomos Dual-Core Architecture Blueprint - 58 Deterministic AST Probes across the 7 Laws" width="100%" />
+  <img src="assets/nomos_hero_blueprint.jpg" alt="Nomos Dual-Core Architecture Blueprint - 58 Deterministic Probes across the 7 Laws" width="100%" />
 </div>
 
 ### The Dual-Core Architecture
